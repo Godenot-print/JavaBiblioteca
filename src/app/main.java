@@ -2,7 +2,7 @@ package app;
 
 import view.TelaBiblioteca;
 
-public class main {
+public class Main {
 
     public static void main(String[] args) {
         // 1. Define o visual para o padrão do sistema operacional (opcional, mas fica mais bonito)
